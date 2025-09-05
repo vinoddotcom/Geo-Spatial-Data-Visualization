@@ -96,7 +96,7 @@ const FeatureCard = () => {
 
   return (
     <div
-      className={`absolute bottom-4 right-4 bg-white shadow-lg rounded-lg p-4 w-64 transition-opacity duration-300 ${
+      className={`absolute bottom-16 right-4 bg-white shadow-lg rounded-lg p-4 w-64 transition-opacity duration-300 max-h-[calc(100vh-150px)] overflow-y-auto z-10 ${
         isVisible ? "opacity-100" : "opacity-0 pointer-events-none"
       }`}
     >

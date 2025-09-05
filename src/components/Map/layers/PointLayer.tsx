@@ -1,6 +1,10 @@
 import { Marker, Popup } from "react-leaflet";
 import { useMapContext } from "../../../hooks/useMapContext";
-import { getMarkerIcon, formatCoordinates } from "../../../utils/geoUtils";
+import {
+  getMarkerIcon,
+  formatCoordinates,
+  getFeatureBounds,
+} from "../../../utils/geoUtils";
 import type { FeatureCollection, Point, GeoJsonProperties } from "geojson";
 
 interface PointLayerProps {
@@ -8,7 +12,7 @@ interface PointLayerProps {
 }
 
 const PointLayer = ({ data }: PointLayerProps) => {
-  const { setSelectedFeature } = useMapContext();
+  const { setSelectedFeature, map } = useMapContext();
 
   return (
     <>
@@ -23,7 +27,16 @@ const PointLayer = ({ data }: PointLayerProps) => {
             position={[coordinates[1], coordinates[0]]}
             icon={getMarkerIcon(featureType)}
             eventHandlers={{
-              click: () => setSelectedFeature(feature),
+              click: () => {
+                setSelectedFeature(feature);
+                // Automatically zoom to the feature when clicked
+                if (map && feature.geometry.coordinates) {
+                  const bounds = getFeatureBounds(feature);
+                  if (bounds) {
+                    map.fitBounds(bounds, { padding: [50, 50], maxZoom: 15 });
+                  }
+                }
+              },
             }}
           >
             <Popup>
