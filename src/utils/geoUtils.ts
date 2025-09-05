@@ -4,27 +4,28 @@ import L from 'leaflet';
 
 // Function to calculate the area of a polygon
 export const calculatePolygonArea = (coordinates: Position[][]): number => {
-    // This is a simple implementation using Leaflet
-    try {
-        const latLngs = coordinates[0].map(coord => [coord[1], coord[0]] as [number, number]);
+  const ring = coordinates?.[0];
+  if (!ring || ring.length < 3) return 0;
 
-        // Calculate area using Shoelace formula (Gauss's area formula)
-        let area = 0;
-        for (let i = 0; i < latLngs.length - 1; i++) {
-            area += latLngs[i][0] * latLngs[i + 1][1] - latLngs[i + 1][0] * latLngs[i][1];
-        }
-        area = Math.abs(area) / 2;
+  // close ring if needed
+  const pts = ring[0] === ring[ring.length - 1] ? ring : [...ring, ring[0]];
 
-        // Rough approximation to convert to square kilometers
-        // This is a very simple conversion and not accurate for large areas
-        const approxSquareKm = area * 111.32 * 111.32;
+  // compute mean latitude
+  const meanLat = pts.reduce((s, p) => s + p[1], 0) / pts.length;
+  const meanLatRad = meanLat * Math.PI / 180;
+  const kmPerDegLat = 111.32;                       // approx
+  const kmPerDegLon = 111.32 * Math.cos(meanLatRad);
 
-        return approxSquareKm;
-    } catch (error) {
-        console.error('Error calculating polygon area:', error);
-        return 0;
-    }
+  const xy = pts.map(([lon, lat]) => [lon * kmPerDegLon, lat * kmPerDegLat]);
+
+  let sum = 0;
+  for (let i = 0; i < xy.length - 1; i++) {
+    sum += xy[i][0] * xy[i + 1][1] - xy[i + 1][0] * xy[i][1];
+  }
+  const areaKm2 = Math.abs(sum) / 2;
+  return areaKm2;
 };
+
 
 // Function to get bounds of a feature
 export const getFeatureBounds = (feature: Feature<Geometry>): LatLngBounds | null => {

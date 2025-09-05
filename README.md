@@ -56,14 +56,11 @@ A React-based spatial data visualization application that displays Point, Polygo
 
 ```
 geo-spectical-react/
-├── docs/                    # Documentation and reference images
 ├── src/
 │   ├── components/          # React components
 │   │   ├── Map/             # Map-related components
 │   │   │   ├── layers/      # Map layer components (Points, Polygons, etc.)
-│   │   │   └── controls/    # Map control components
 │   │   ├── UI/              # User interface components
-│   │   └── common/          # Common shared components
 │   ├── context/             # React context providers
 │   ├── hooks/               # Custom React hooks
 │   ├── utils/               # Utility functions

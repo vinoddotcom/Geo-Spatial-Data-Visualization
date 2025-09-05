@@ -50,23 +50,28 @@ export const MapProvider = ({ children }: { children: ReactNode }) => {
     Point,
     GeoJsonProperties
   > | null>(null);
+
   const [polygonData, setPolygonData] = useState<FeatureCollection<
     Polygon,
     GeoJsonProperties
   > | null>(null);
+
   const [multiPolygonData, setMultiPolygonData] = useState<FeatureCollection<
     MultiPolygon,
     GeoJsonProperties
   > | null>(null);
+
   const [selectedFeature, setSelectedFeature] = useState<Feature<
     Geometry,
     GeoJsonProperties
   > | null>(null);
+
   const [isLoading, setIsLoading] = useState({
     points: false,
     polygons: false,
     multiPolygons: false,
   });
+  
   const [error, setError] = useState<string | null>(null);
 
   // Helper function to update loading state
