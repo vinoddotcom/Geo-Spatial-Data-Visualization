@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "National Mall",
+        "type": "park",
+        "description": "National park in downtown Washington, D.C.",
+        "area": 146.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-77.0532, 38.8894],
+            [-77.0465, 38.8909],
+            [-77.0352, 38.8897],
+            [-77.0222, 38.8876],
+            [-77.0154, 38.8894],
+            [-77.0146, 38.8844],
+            [-77.0203, 38.8830],
+            [-77.0263, 38.8830],
+            [-77.0320, 38.8834],
+            [-77.0378, 38.8825],
+            [-77.0525, 38.8858],
+            [-77.0532, 38.8894]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Tidal Basin",
+        "type": "water",
+        "description": "Partially man-made reservoir in Washington, D.C.",
+        "area": 107.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-77.0442, 38.8857],
+            [-77.0413, 38.8872],
+            [-77.0374, 38.8879],
+            [-77.0336, 38.8878],
+            [-77.0300, 38.8867],
+            [-77.0293, 38.8843],
+            [-77.0301, 38.8818],
+            [-77.0339, 38.8799],
+            [-77.0385, 38.8792],
+            [-77.0432, 38.8807],
+            [-77.0454, 38.8831],
+            [-77.0442, 38.8857]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "East Potomac Park",
+        "type": "park",
+        "description": "Man-made island and park in Washington, D.C.",
+        "area": 134.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-77.0332, 38.8787],
+            [-77.0370, 38.8780],
+            [-77.0407, 38.8745],
+            [-77.0421, 38.8719],
+            [-77.0357, 38.8697],
+            [-77.0263, 38.8706],
+            [-77.0220, 38.8736],
+            [-77.0248, 38.8766],
+            [-77.0302, 38.8778],
+            [-77.0332, 38.8787]
+          ]
+        ]
+      }
+    }
+  ]
+}

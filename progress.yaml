@@ -1,0 +1,29 @@
+tasks:
+  - description: "Set up project with React + TypeScript using Vite"
+    status: done
+  - description: "Install necessary dependencies (Leaflet, React-Leaflet, Tailwind CSS)"
+    status: done
+  - description: "Set up project folder structure"
+    status: done
+  - description: "Create basic components structure (App, Map Container, etc.)"
+    status: done
+  - description: "Create mock data for points, polygons, and multipolygons"
+    status: done
+  - description: "Implement Map container using Leaflet"
+    status: done
+  - description: "Implement Point data layer with Geo markers"
+    status: done
+  - description: "Implement Polygon layer"
+    status: done
+  - description: "Implement interaction with map events (click, load)"
+    status: done
+  - description: "Create UI cards to show feature data"
+    status: done
+  - description: "Add styling with Tailwind CSS"
+    status: done
+  - description: "Ensure TypeScript type safety across the application"
+    status: done
+  - description: "Test application functionality"
+    status: done
+  - description: "Fix any bugs and TypeScript errors"
+    status: done

@@ -1,0 +1,133 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 1,
+                "name": "Washington Monument",
+                "type": "landmark",
+                "description": "Iconic obelisk on the National Mall"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -77.0353,
+                    38.8895
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 2,
+                "name": "Lincoln Memorial",
+                "type": "landmark",
+                "description": "Neoclassical monument to the 16th US president"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -77.0502,
+                    38.8893
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 3,
+                "name": "White House",
+                "type": "landmark",
+                "description": "Official residence and workplace of the President of the United States"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -77.0366,
+                    38.8977
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 4,
+                "name": "United States Capitol",
+                "type": "landmark",
+                "description": "Meeting place of the United States Congress"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -77.0086,
+                    38.8899
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 5,
+                "name": "National Air and Space Museum",
+                "type": "museum",
+                "description": "Museum of aircraft and spacecraft"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -77.0200,
+                    38.8881
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 6,
+                "name": "Jefferson Memorial",
+                "type": "landmark",
+                "description": "Monument to Thomas Jefferson"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -77.0365,
+                    38.8814
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 7,
+                "name": "Pentagon",
+                "type": "landmark",
+                "description": "Headquarters of the United States Department of Defense"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -77.0562,
+                    38.8719
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 8,
+                "name": "Arlington National Cemetery",
+                "type": "landmark",
+                "description": "United States military cemetery"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -77.0675,
+                    38.8783
+                ]
+            }
+        }
+    ]
+}
